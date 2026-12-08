@@ -368,7 +368,7 @@ it again. Host rendering is also available for the block forms.
 ```powershell
 $env:CGO_ENABLED = "0"
 go run ./cmd/demo
-go run ./cmd/demo -file "D:\Rust\labs\ddiary\data\documents\减内脏脂肪正确思路.md"
+go run ./cmd/demo -file "减内脏脂肪正确思路.md"
 go run ./cmd/shot -file testdata/parity.md -out html.png -width 1000 -height 700
 go test ./...
 ```
